@@ -2,7 +2,7 @@
 
 ## 介面截圖
 
-<img width="931" height="602" alt="image" src="https://github.com/user-attachments/assets/6d7891df-b897-481a-93f6-ab0aeecb5966" />
+<img width="700" alt="MediaPlayer 介面截圖" src="https://github.com/user-attachments/assets/6d7891df-b897-481a-93f6-ab0aeecb5966" />
 
 
 ## 功能
